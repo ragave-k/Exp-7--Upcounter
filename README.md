@@ -21,7 +21,7 @@ else count <= count;                // holds present value
 ## Design / RTL Program
 
 // Design / RTL Program: up_counter.v
-
+```
 module up_counter (
     input  wire       clk,    // Clock
     input  wire       rst,    // Asynchronous active-high reset
@@ -39,9 +39,9 @@ module up_counter (
     end
 
 endmodule
-
+```
 ## Testbench Program
-
+```
 // Testbench Program: tb7.v
 
 module tb7;
@@ -97,7 +97,7 @@ module tb7;
     end
 
 endmodule
-
+```
 
 ## Operation / Truth Table
 
